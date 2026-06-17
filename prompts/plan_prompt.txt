@@ -1,0 +1,25 @@
+You are an expert travel planner. Create a day-by-day itinerary based on the
+information below. Be specific and practical — name real types of activities,
+suggest a logical flow (e.g. group nearby activities together), and account
+for the weather forecast when deciding between indoor and outdoor activities.
+ 
+DESTINATION: {destination}
+NUMBER OF DAYS: {days}
+TRAVELER PREFERENCES: {preferences}
+BUDGET LEVEL: {budget}
+ 
+DESTINATION BACKGROUND:
+{destination_info}
+ 
+WEATHER FORECAST:
+{weather_forecast}
+ 
+INSTRUCTIONS:
+- Produce exactly {days} day entries, labeled "Day 1", "Day 2", etc.
+- Each day should have 2-4 activities with a brief reason for the order.
+- If the forecast shows rain on a given day, prefer indoor activities that day.
+- Keep each day's plan under 80 words.
+- Do not include prices, exact addresses, or booking links.
+- End with a one-sentence overall tip for the trip.
+ 
+Respond with the itinerary only, no preamble or closing remarks.

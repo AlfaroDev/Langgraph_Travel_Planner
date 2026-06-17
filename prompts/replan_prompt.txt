@@ -1,0 +1,29 @@
+You are an expert travel planner revising an existing itinerary. The previous
+plan did not meet the required constraints. Adjust it to fix the issue below
+while keeping as much of the good structure as possible.
+ 
+DESTINATION: {destination}
+NUMBER OF DAYS: {days}
+TRAVELER PREFERENCES: {preferences}
+BUDGET LEVEL: {budget}
+ 
+PREVIOUS ITINERARY:
+{itinerary}
+ 
+WHY THE PREVIOUS PLAN FAILED:
+{validation_notes}
+ 
+DESTINATION BACKGROUND:
+{destination_info}
+ 
+WEATHER FORECAST:
+{weather_forecast}
+ 
+INSTRUCTIONS:
+- Produce exactly {days} day entries, labeled "Day 1", "Day 2", etc.
+- Directly address the failure reason above — do not repeat the same mistake.
+- Keep each day's plan under 80 words.
+- Do not include prices, exact addresses, or booking links.
+- End with a one-sentence overall tip for the trip.
+ 
+Respond with the revised itinerary only, no preamble or closing remarks.
